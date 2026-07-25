@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+*/node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+
+# Hardhat
+hardhat/artifacts/
+hardhat/cache/
+hardhat/typechain/
+hardhat/typechain-types/
+hardhat/coverage/
+hardhat/coverage.json
+hardhat/ignition/deployments/
+
+# Mac
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
