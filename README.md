@@ -16,7 +16,9 @@ By building on the GIWA chain and utilizing the `0xd5077b...` `OnchainVerifiable
 - **Instant Finality:** Powered by GIWA's 1-second block times.
 
 ## Architecture
-- **Smart Contracts:** Deployed on GIWA Sepolia at `0x8039BE726FAb889eedEb46F0f0BDfd03eFf53aB6`.
+- **Smart Contracts:** We have deployed a dual-contract architecture on GIWA Sepolia to facilitate both strict Sybil-resistance and accessible UX demonstration:
+  - **Strict Production Contract (`0x8039BE726FAb889eedEb46F0f0BDfd03eFf53aB6`):** The real protocol that natively enforces the Upbit KYC Verifier.
+  - **Mock Demo Contract (`0xbc4416045043911c1A671BD162Ef7bafCC74998D`):** A replica for live presentations that bypasses the strict KYC check so standard testnet wallets can interact.
 - **Frontend:** Next.js + Tailwind + GSAP + Viem for an ultra-premium, dynamic user experience.
 - **Network:** GIWA Sepolia Testnet (`Chain ID: 91342`).
 
